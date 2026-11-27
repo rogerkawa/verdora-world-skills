@@ -1,0 +1,26 @@
+.cardCategory {
+    display: flex;
+}
+.cardText{
+    background-color: var(--color6);
+    padding: 0.7rem;
+}
+.cardCategory a{
+    border: none !important;
+    transition: 0.3s;
+}
+.cardCategory a div img{
+    width: 100%;
+    transition: 0.3s;
+}
+.cardText span{
+    font-family: var(--fontPrimary);
+        text-transform: uppercase;
+    color: var(--color1);
+}
+@media (max-width: 768px) {
+    .cardCategory{
+        align-items: center;
+        justify-content: center;
+    }
+}

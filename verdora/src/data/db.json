@@ -1,0 +1,272 @@
+[
+  {
+    "id": 1,
+    "imagem": "/images/cachepot-aurea.webp",
+    "categoria": "Acessórios decorativos",
+    "nome": "Cachepot Aura Tripod — Série Porcelana",
+    "valor": 347.88,
+    "desconto": 20,
+    "valorDesconto": 289.90,
+    "parcelamento": "Ou até 12x de R$ 24,16",
+    "descricao": "O Cachepot Aura Tripod — Série Porcelana combina elegância e design contemporâneo em uma peça sofisticada, ideal para valorizar plantas ornamentais e transformar qualquer ambiente com charme e leveza.",
+    "informacoes": [
+      "Tamanho: 18 × 18 × 25 cm (estimado).",
+      "Iluminação: ideal para plantas de ambientes internos com luz indireta.",
+      "Cuidados: limpar com pano macio e evitar quedas ou impactos na porcelana.",
+      "Material: porcelana com suporte tripé decorativo."
+    ]
+  },
+  {
+    "id": 2,
+    "imagem": "/images/escultura-organica-1.png",
+    "categoria": "Acessórios decorativos",
+    "nome": "Escultura Orgânica Minimalista",
+    "valor": 219.90,
+    "desconto": 10,
+    "valorDesconto": 197.91,
+    "parcelamento": "Ou até 12x de R$ 16,49",
+    "descricao": "Uma peça decorativa de formas orgânicas e acabamento sofisticado, perfeita para compor estantes, aparadores e mesas laterais. Seu design minimalista adiciona personalidade sem sobrecarregar o ambiente.",
+    "informacoes": [
+      "Tamanho: 22 × 12 × 28 cm.",
+      "Material: resina de alta qualidade.",
+      "Acabamento: fosco texturizado.",
+      "Cuidados: limpar com pano seco e macio."
+    ]
+  },
+  {
+    "id": 3,
+    "imagem": "/images/bandeja-arc.jpg",
+    "categoria": "Acessórios decorativos",
+    "nome": "Bandeja Arc — Coleção Essencial",
+    "valor": 159.90,
+    "desconto": 15,
+    "valorDesconto": 135.92,
+    "parcelamento": "Ou até 12x de R$ 11,33",
+    "descricao": "A Bandeja Arc une funcionalidade e estética em um acessório versátil. Ideal para organizar pequenos objetos, perfumes e acessórios, trazendo equilíbrio e elegância à decoração.",
+    "informacoes": [
+      "Tamanho: 30 × 18 × 3 cm.",
+      "Material: madeira natural.",
+      "Acabamento: selado e acetinado.",
+      "Cuidados: evitar contato prolongado com água."
+    ]
+  },
+  {
+    "id": 4,
+    "imagem": "/images/costela-de-adao.png",
+    "categoria": "Plantas ornamentais",
+    "nome": "Costela-de-Adão",
+    "valor": 347.88,
+    "desconto": 20,
+    "valorDesconto": 289.90,
+    "parcelamento": "Ou até 12x de R$ 24,16",
+    "descricao": "A Costela-de-Adão é uma planta tropical de folhas exuberantes e recortes marcantes, perfeita para trazer frescor, elegância e personalidade à decoração. Ideal para ambientes internos com luz indireta e regas moderadas.",
+    "informacoes": [
+      "Iluminação: luz indireta abundante, evitando sol forte direto.",
+      "Rega: 1 a 2 vezes por semana, conforme a umidade do solo.",
+      "Tamanho: pode atingir de 1 a 3 metros em ambientes internos.",
+      "Cuidados: manter o solo bem drenado e limpar as folhas regularmente.",
+      "Atenção: tóxica para cães e gatos se ingerida."
+    ]
+  },
+  {
+    "id": 5,
+    "imagem": "/images/jiboia-verde.jpg",
+    "categoria": "Plantas ornamentais",
+    "nome": "Jiboia Verde",
+    "valor": 89.90,
+    "desconto": 10,
+    "valorDesconto": 80.91,
+    "parcelamento": "Ou até 12x de R$ 6,74",
+    "descricao": "A Jiboia Verde é uma planta de fácil cultivo, conhecida por suas folhas em formato de coração e crescimento pendente. Uma excelente escolha para prateleiras, suportes suspensos e ambientes internos.",
+    "informacoes": [
+      "Iluminação: luz indireta ou meia-sombra.",
+      "Rega: quando a superfície do solo estiver seca.",
+      "Tamanho: ramos podem ultrapassar 1 metro.",
+      "Cuidados: realizar podas para controlar o crescimento.",
+      "Atenção: tóxica para cães e gatos se ingerida."
+    ]
+  },
+  {
+    "id": 6,
+    "imagem": "/images/ficus-lyrata.jpg",
+    "categoria": "Plantas ornamentais",
+    "nome": "Ficus Lyrata",
+    "valor": 429.90,
+    "desconto": 12,
+    "valorDesconto": 378.31,
+    "parcelamento": "Ou até 12x de R$ 31,53",
+    "descricao": "Com folhas grandes e marcantes, o Ficus Lyrata é uma planta ornamental que se destaca pela presença escultural. Ideal para preencher cantos e criar pontos de destaque em ambientes amplos.",
+    "informacoes": [
+      "Iluminação: luz indireta abundante.",
+      "Rega: manter o solo levemente úmido, sem encharcar.",
+      "Tamanho: pode ultrapassar 2 metros em ambientes internos.",
+      "Cuidados: evitar mudanças frequentes de localização.",
+      "Atenção: pode ser tóxico para cães e gatos."
+    ]
+  },
+  {
+    "id": 7,
+    "imagem": "/images/vaso-cilindrico-areia.jpg",
+    "categoria": "Vasos e cachepots",
+    "nome": "Vaso Cilíndrico Areia",
+    "valor": 189.90,
+    "desconto": 15,
+    "valorDesconto": 161.42,
+    "parcelamento": "Ou até 12x de R$ 13,45",
+    "descricao": "O Vaso Cilíndrico Areia apresenta linhas simples e acabamento elegante, ideal para composições contemporâneas. Sua tonalidade neutra combina facilmente com diferentes estilos de decoração.",
+    "informacoes": [
+      "Tamanho: 20 × 20 × 32 cm.",
+      "Material: cerâmica.",
+      "Acabamento: fosco em tom areia.",
+      "Indicação: plantas ornamentais de pequeno e médio porte.",
+      "Cuidados: limpar com pano úmido."
+    ]
+  },
+  {
+    "id": 8,
+    "imagem": "/images/cachepot-terracota.jpg",
+    "categoria": "Vasos e cachepots",
+    "nome": "Cachepot Terracota — Linha Natural",
+    "valor": 129.90,
+    "desconto": 10,
+    "valorDesconto": 116.91,
+    "parcelamento": "Ou até 12x de R$ 9,74",
+    "descricao": "Inspirado nas texturas naturais, o Cachepot Terracota traz aconchego e personalidade para a decoração. Uma peça versátil para valorizar folhagens e pequenas plantas ornamentais.",
+    "informacoes": [
+      "Tamanho: 16 × 16 × 18 cm.",
+      "Material: cerâmica.",
+      "Acabamento: textura artesanal em terracota.",
+      "Indicação: plantas de pequeno porte.",
+      "Cuidados: limpar com pano macio."
+    ]
+  },
+  {
+    "id": 9,
+    "imagem": "/images/vaso-organico-offwhite.jpg",
+    "categoria": "Vasos e cachepots",
+    "nome": "Vaso Orgânico Off White",
+    "valor": 259.90,
+    "desconto": 18,
+    "valorDesconto": 213.12,
+    "parcelamento": "Ou até 12x de R$ 17,76",
+    "descricao": "Com silhueta assimétrica e acabamento delicado, o Vaso Orgânico Off White transforma a decoração em uma composição contemporânea. Ideal para ambientes minimalistas e naturais.",
+    "informacoes": [
+      "Tamanho: 24 × 18 × 26 cm.",
+      "Material: cerâmica esmaltada.",
+      "Acabamento: off white acetinado.",
+      "Indicação: plantas ornamentais ou uso decorativo.",
+      "Cuidados: evitar produtos abrasivos."
+    ]
+  }
+
+,
+  {
+    "id": 10,
+    "imagem": "/images/samambaia-americana.jpg",
+    "categoria": "Plantas ornamentais",
+    "nome": "Samambaia Americana",
+    "valor": 119.90,
+    "desconto": 10,
+    "valorDesconto": 107.91,
+    "parcelamento": "Ou até 12x de R$ 8,99",
+    "descricao": "A Samambaia Americana é uma planta ornamental de folhagem volumosa e delicada, ideal para criar ambientes acolhedores e trazer um toque natural à decoração. Fica especialmente bonita em suportes suspensos e jardins internos.",
+    "informacoes": [
+      "Iluminação: meia-sombra ou luz indireta.",
+      "Rega: manter o substrato úmido, sem encharcar.",
+      "Tamanho: folhas podem atingir até 1 metro.",
+      "Cuidados: aprecia ambientes úmidos e boa ventilação.",
+      "Atenção: geralmente considerada não tóxica para cães e gatos."
+    ]
+  },
+  {
+    "id": 11,
+    "imagem": "/images/zamioculca-verde.jpg",
+    "categoria": "Plantas ornamentais",
+    "nome": "Zamioculca Verde",
+    "valor": 159.90,
+    "desconto": 15,
+    "valorDesconto": 135.92,
+    "parcelamento": "Ou até 12x de R$ 11,33",
+    "descricao": "A Zamioculca Verde combina folhas brilhantes e crescimento elegante em uma planta resistente e de baixa manutenção. É perfeita para complementar salas, escritórios e espaços com iluminação indireta.",
+    "informacoes": [
+      "Iluminação: luz indireta ou ambientes de meia-sombra.",
+      "Rega: moderada, permitindo que o solo seque entre as regas.",
+      "Tamanho: pode atingir entre 60 e 100 cm.",
+      "Cuidados: utilizar substrato bem drenado.",
+      "Atenção: tóxica para cães e gatos se ingerida."
+    ]
+  },
+  {
+    "id": 12,
+    "imagem": "/images/vaso-greco-travertino.jpg",
+    "categoria": "Vasos e cachepots",
+    "nome": "Vaso Greco — Efeito Travertino",
+    "valor": 319.90,
+    "desconto": 20,
+    "valorDesconto": 255.92,
+    "parcelamento": "Ou até 12x de R$ 21,33",
+    "descricao": "Inspirado na estética das pedras naturais, o Vaso Greco apresenta textura sofisticada e formas equilibradas. Uma peça de destaque para composições elegantes em salas, varandas cobertas e ambientes contemporâneos.",
+    "informacoes": [
+      "Tamanho: 28 × 28 × 38 cm.",
+      "Material: cerâmica.",
+      "Acabamento: efeito travertino em tom bege.",
+      "Indicação: plantas de médio porte.",
+      "Cuidados: limpar com pano macio e seco."
+    ]
+  },
+  {
+    "id": 13,
+    "imagem": "/images/cachepot-cubo-preto.webp",
+    "categoria": "Vasos e cachepots",
+    "nome": "Cachepot Cubo — Preto Fosco",
+    "valor": 149.90,
+    "desconto": 10,
+    "valorDesconto": 134.91,
+    "parcelamento": "Ou até 12x de R$ 11,24",
+    "descricao": "Com geometria marcante e acabamento preto fosco, o Cachepot Cubo oferece uma proposta moderna e minimalista. Ideal para destacar folhagens e criar contrastes interessantes na decoração.",
+    "informacoes": [
+      "Tamanho: 18 × 18 × 18 cm.",
+      "Material: cerâmica.",
+      "Acabamento: preto fosco.",
+      "Indicação: plantas de pequeno e médio porte.",
+      "Cuidados: limpar com pano úmido e evitar impactos."
+    ]
+  },
+  {
+    "id": 14,
+    "imagem": "/images/luminaria-organica.webp",
+    "categoria": "Acessórios decorativos",
+    "nome": "Luminária Orgânica — Coleção Forma",
+    "valor": 389.90,
+    "desconto": 15,
+    "valorDesconto": 331.42,
+    "parcelamento": "Ou até 12x de R$ 27,62",
+    "descricao": "A Luminária Orgânica combina formas suaves e iluminação aconchegante em uma peça que valoriza a decoração. Seu design contemporâneo transforma mesas laterais e aparadores em pontos de destaque.",
+    "informacoes": [
+      "Tamanho: 25 × 25 × 38 cm.",
+      "Material: metal e cúpula de tecido.",
+      "Iluminação: luz ambiente difusa.",
+      "Soquete: E27.",
+      "Cuidados: limpar com pano seco e utilizar lâmpada compatível."
+    ]
+  },
+  {
+    "id": 15,
+    "imagem": "/images/vaso-decorativo-arco.jpg",
+    "categoria": "Acessórios decorativos",
+    "nome": "Vaso Decorativo Arco — Linha Escultural",
+    "valor": 229.90,
+    "desconto": 12,
+    "valorDesconto": 202.31,
+    "parcelamento": "Ou até 12x de R$ 16,86",
+    "descricao": "O Vaso Decorativo Arco apresenta uma composição escultural com curvas suaves e acabamento elegante. Desenvolvido para valorizar mesas, estantes e aparadores, mesmo sem a presença de plantas ou flores.",
+    "informacoes": [
+      "Tamanho: 20 × 12 × 26 cm.",
+      "Material: cerâmica.",
+      "Acabamento: fosco em tom off white.",
+      "Indicação: decoração de interiores e arranjos secos.",
+      "Cuidados: limpar com pano macio e evitar quedas."
+    ]
+  }
+
+]

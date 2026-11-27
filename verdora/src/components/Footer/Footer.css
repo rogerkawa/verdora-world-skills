@@ -1,0 +1,124 @@
+footer{
+    display: flex;
+    padding: 3rem 1rem;
+    background: var(--color2);
+}
+.gridFooter{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    align-items: stretch;
+    width: 100%;
+    gap: 1rem;
+}
+.gridFooter div:not(.gridFooter div:last-child){
+    border-right: 2px solid var(--color3);
+}
+.gridFooter div:first-child img{
+    width: 10vw;
+}
+.gridFooter div:nth-child(2) a{
+    text-transform: uppercase;
+    text-decoration: underline;
+    font-size: 0.8rem;
+}
+.gridFooter div:last-child{
+    text-transform: uppercase;
+    color: var(--color3);
+}
+.gridFooter div:last-child p{
+    font-family: var(--fontPrimary);
+    font-size: 1.3rem;
+}
+.gridFooter div{
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 0.5rem;
+}
+.footerSessoes{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.footerSessoes h3{
+    text-transform: uppercase;
+    font-family: var(--fontPrimary);
+    font-weight: 400;
+    color: var(--color3);
+}
+.footerSessoes a{
+    color: var(--color4);
+}
+
+@media (max-width: 900px) {
+    .gridFooter {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .gridFooter div:not(.gridFooter > div:nth-child(1), .gridFooter > div:nth-child(3)){
+    border-right: none;
+}
+    .gridFooter div:first-child img {
+        width: 100px;
+    }
+}
+
+@media (max-width: 600px) {
+    footer {
+        padding: 2rem 1rem;
+    }
+
+    .gridFooter {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0;
+    }
+
+    .gridFooter div {
+        padding: 1rem;
+    }
+
+    .gridFooter div:not(:nth-child(2)) {
+        border-right: none;
+    }
+
+    .gridFooter div:nth-child(1),
+    .gridFooter div:nth-child(2) {
+        border-bottom: 1px solid var(--color3);
+    }
+
+    .gridFooter div:first-child img {
+        width: 80px;
+    }
+
+    .gridFooter div:last-child p {
+        font-size: 1rem;
+    }
+
+    .footerSessoes {
+        gap: 0.7rem;
+    }
+
+    .footerSessoes h3 {
+        font-size: 0.9rem;
+    }
+
+    .footerSessoes a {
+        font-size: 0.7rem;
+    }
+}
+
+@media (max-width: 380px) {
+    .gridFooter {
+        grid-template-columns: 1fr;
+    }
+
+    .gridFooter div {
+        border-right: none !important;
+        border-bottom: 1px solid var(--color3);
+    }
+
+    .gridFooter div:last-child {
+        border-bottom: none;
+    }
+}

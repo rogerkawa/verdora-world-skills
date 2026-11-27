@@ -1,0 +1,149 @@
+
+.containerCatalogo {
+    width: 90%;
+    margin: 2.5rem auto;
+}
+
+.categoriaItem {
+    margin-bottom: 1rem;
+}
+
+.categoriaItem span {
+    font-size: 0.85rem;
+    font-family: var(--fontPrimary);
+    text-transform: uppercase;
+}
+
+.gradeItensCatalogo {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.cardCatalogo {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 0.7rem;
+}
+
+.imageItem {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.8;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.imageItem img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.imageItem:hover img {
+    transform: scale(1.04);
+}
+
+.imageItem span {
+    position: absolute;
+    top: 0.6rem;
+    left: 0.6rem;
+    background: var(--color5);
+    color: #fff;
+    padding: 0.3rem 0.6rem;
+    border-radius: 20px;
+    font-size: 0.55rem;
+    text-transform: uppercase;
+}
+
+.infosItensCatalogo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.55rem;
+}
+
+.infosItensCatalogo > span {
+    font-family: var(--fontPrimary);
+    font-size: 0.7rem;
+    color: #b5c1ae;
+    text-transform: uppercase;
+}
+
+.infosItensCatalogo p {
+    font-family: var(--fontPrimary);
+    font-size: 0.9rem;
+    line-height: 1.4;
+    text-transform: uppercase;
+    min-height: 2.5em;
+}
+
+.infosItensCatalogo div {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.infosItensCatalogo div span {
+    font-family: var(--fontPrimary);
+    font-size: 0.9rem;
+}
+
+.infosItensCatalogo div span:nth-child(1) {
+    color: var(--color5);
+}
+
+.infosItensCatalogo div span:nth-child(2) {
+    color: #999;
+    text-decoration: line-through;
+}
+
+.cardCatalogo a {
+    display: inline-block;
+    width: fit-content;
+    text-transform: uppercase;
+    font-family: var(--fontPrimary);
+    font-size: 0.7rem;
+    color: #fff;
+    background: var(--color5);
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+    letter-spacing: 1px;
+    font-weight: 400;
+}
+
+.cardCatalogo a:hover {
+    background: #31572b;
+}
+
+@media (max-width: 900px) {
+    .gradeItensCatalogo {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .containerCatalogo {
+        width: 92%;
+    }
+
+    .gradeItensCatalogo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem 1rem;
+    }
+
+    .infosItensCatalogo p {
+        font-size: 0.68rem;
+    }
+}
+
+@media (max-width: 350px) {
+    .gradeItensCatalogo {
+        grid-template-columns: 1fr;
+    }
+}

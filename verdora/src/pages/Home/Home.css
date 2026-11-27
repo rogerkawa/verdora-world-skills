@@ -1,0 +1,376 @@
+.hero {
+    background-image: url('./images/hero.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 50vh;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+.hero > div {
+    padding: 2rem 1rem;
+    margin-left: 2rem;
+    width: min(40vw, 600px);
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+.heroTxt{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.heroTxt h1{
+    text-transform: uppercase;
+    font-weight: 400;
+    color: var(--color2);
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin-top: 2rem;
+}
+.heroTxt span{
+    color: var(--color5);
+    font-family: var(--fontPrimary);
+}
+.heroTxt p{
+    font-size: clamp(0.8rem, 1vw, 1rem);
+    color: var(--color4);
+}
+.hero div a{
+    text-transform: uppercase;
+    color: var(--color5);
+    border: 1px solid var(--color5);
+    width: fit-content;
+    text-align: center;
+    border-radius: 0.8rem;
+    padding: 0.6rem 1rem;
+    font-size: clamp(0.5rem, 1vw, 1rem);
+    transition: 0.5s;
+}
+.hero div a:hover{
+    background: var(--color5);
+    color: var(--color3);
+}
+.category{
+    padding: 2rem 0;
+}
+.categoryContainer h2{
+    text-transform: uppercase;
+    color: var(--color1);
+    font-weight: 400;
+    font-size: clamp(1.5rem, 2vw, 3.2rem);
+}
+.categoryContainer{
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+.categoryContainer > a{
+    text-transform: uppercase;
+    font-family: var(--fontPrimary);
+    color: var(--color1);
+    border: 1px solid var(--color1);
+    padding: 0.7rem 1.4rem;
+    border-radius: 0.8rem;
+}
+.categoryContainer > a{
+    color: var(--color3);
+    background: var(--color5);
+}
+
+.categoryCards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.productsMain{
+    padding: 2rem 0;
+    background: var(--color4);
+    
+}
+.productsMain h2{
+    color: var(--color3);
+    font-weight: 400;
+    font-size: clamp(1.5rem, 2vw, 3rem);
+}
+.productsContainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+}
+.productsContainer h2{
+    text-transform: uppercase;
+    font-size: clamp(2rem, 1vw, 3rem);
+}
+.productsCards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.productsContainer > a{
+    text-transform: uppercase;
+    color: #fff;
+    border: 1px solid var(--color3);
+    padding: 0.8rem 2rem;
+    border-radius: 1rem;
+}
+.sobre{
+    padding: 2rem 0;
+    display: flex;
+    align-items: center;
+}
+.sobreContainer{
+    margin: 0 auto;
+    padding: 2rem;
+}
+.sobreContainer h2{
+    text-transform: uppercase;
+    padding: 0 0 2rem 0;
+    font-size: 1.9rem;
+    font-weight: 400;
+}
+
+.infosSobre {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 2rem;
+}
+
+.infosSobre > div {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.infosSobre div:nth-child(2) img {
+    width: min(20vw, 250px);
+    height: auto;
+}
+
+.iconsSobre{
+    padding: 1.8rem;
+    background: var(--color6);
+    border-radius: 50%;
+}
+.bi-flower2{
+    font-size: 3rem;
+}
+.infosSobre div article{
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    align-items: center;
+}
+.infosSobre div article div:nth-child(2) p{
+    font-size: 1.3rem;
+    font-family: var(--fontPrimary);
+    color: var(--color5);
+}
+@media (max-width: 1024px) {
+
+    .hero {
+        min-height: 45vh;
+        background-position: 10% center;
+    }
+
+    .hero > div {
+        width: 55%;
+        margin-left: 1rem;
+    }
+
+    .categoryCards {
+        gap: 1.5rem;
+    }
+
+    .productsCards {
+        gap: 1.5rem;
+    }
+
+    .infosSobre {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+
+    .infosSobre > div:nth-child(2) {
+        display: none;
+    }
+
+    .infosSobre div article {
+        align-items: flex-start;
+    }
+
+    .infosSobre div article div:nth-child(2) p {
+        font-size: 1.1rem;
+    }
+
+    .iconsSobre {
+        padding: 1.2rem;
+    }
+
+    .bi-flower2 {
+        font-size: 2rem;
+    }
+}
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 400px;
+        background-position: 10% center;
+    }
+
+    .hero > div {
+        width: 65%;
+        margin-left: 0;
+        padding: 1.5rem;
+        gap: 1.5rem;
+    }
+
+    .heroTxt h1 {
+        font-size: clamp(1.7rem, 6vw, 2.5rem);
+        margin-top: 0;
+    }
+
+    .heroTxt p {
+        font-size: 0.9rem;
+    }
+
+    .hero div a {
+        font-size: 0.8rem;
+    }
+
+    .category {
+        padding: 3rem 1rem;
+    }
+
+    .categoryCards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+        width: 100%;
+    }
+
+    .productsMain {
+        padding: 3rem 1rem;
+    }
+
+    .productsCards {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+        width: 100%;
+    }
+
+    .sobre {
+        padding: 2rem 1rem;
+    }
+
+    .sobreContainer {
+        padding: 1rem 0;
+        width: 100%;
+    }
+
+    .sobreContainer h2 {
+        font-size: 1.7rem;
+    }
+
+    .infosSobre {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+
+    .infosSobre > div {
+        gap: 2rem;
+    }
+
+    .infosSobre > div:nth-child(2) {
+        display: flex;
+        align-items: center;
+    }
+
+    .infosSobre div:nth-child(2) img {
+        width: min(65%, 220px);
+    }
+
+    .infosSobre div article {
+        justify-content: flex-start;
+        gap: 1rem;
+    }
+
+    .infosSobre div article div:nth-child(2) p {
+        font-size: 1rem;
+    }
+
+    .iconsSobre {
+        padding: 1rem;
+        flex-shrink: 0;
+    }
+
+    .bi-flower2 {
+        font-size: 1.7rem;
+    }
+}
+@media (max-width: 480px) {
+
+    .hero {
+        min-height: 380px;
+        background-position: 30% center;
+    }
+
+    .hero > div {
+        width: 85%;
+        padding: 1rem;
+    }
+
+    .heroTxt h1 {
+        font-size: 1.8rem;
+    }
+
+    .heroTxt p {
+        font-size: 0.85rem;
+        max-width: 270px;
+    }
+
+    .categoryContainer h2,
+    .productsContainer h2 {
+        font-size: 1.8rem;
+    }
+
+    .categoryCards {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .productsCards {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .sobreContainer h2 {
+        font-size: 1.6rem;
+    }
+
+    .infosSobre div article {
+        gap: 0.8rem;
+    }
+
+    .infosSobre div article div:nth-child(2) p {
+        font-size: 0.9rem;
+    }
+
+    .iconsSobre {
+        padding: 0.8rem;
+    }
+
+    .bi-flower2 {
+        font-size: 1.5rem;
+    }
+}
